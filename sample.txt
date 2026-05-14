@@ -1,0 +1,19 @@
+Artificial Intelligence Overview
+
+Python is a programming language widely used in AI development.
+It is easy to learn and has many libraries like LangChain and TensorFlow.
+
+LangChain is a framework for building AI applications.
+It helps developers connect Large Language Models with tools and data sources.
+
+RAG stands for Retrieval Augmented Generation.
+It allows AI to answer questions from your own documents accurately.
+
+Agentic AI refers to AI systems that can take autonomous actions.
+These systems can plan, use tools, and complete complex tasks automatically.
+
+ChromaDB is a vector database used in RAG applications.
+It stores document embeddings and enables semantic search.
+
+Groq is a platform that provides fast AI inference.
+It supports models like Llama and Mixtral for free usage.
